@@ -1,0 +1,244 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  padding: 0;
+  margin: 0;
+}
+
+/*nav*/
+nav {
+  border-bottom: 1px solid #ffedd4;
+}
+nav .nav-icon {
+  width: 50px;
+  height: 50px;
+  background-color: #ff5508;
+}
+nav .image-nav img {
+  width: 40px;
+  height: 40px;
+  border-color: #ffb86a;
+}
+nav ul li a:hover {
+  color: #ff5508;
+}
+
+
+/*hero*/
+.hero {
+  background-color: #fffaeb;
+}
+.hero .container {
+  border: 1px solid #ffedd4;
+  overflow: hidden;
+  padding: 0;
+}
+.hero .main-badge {
+  top: 20px;
+  left: 20px;
+}
+.hero .image-details {
+  bottom: 20px;
+  left: 25px;
+  width: 90%;
+  padding: 25px 40px;
+  border-radius: 20px;
+}
+
+.hero .icons {
+  width: 50px;
+  height: 50px;
+  background-color: #ffedd4;
+}
+.hero .icons:hover {
+  background-color: #ffd6a7;
+  cursor: pointer;
+}
+.hero .icons .svg-inline--fa {
+  color: #f54900;
+}
+.hero .badges {
+  padding-top: 40px;
+}
+.hero .badge1 {
+  color: #008236;
+  background-color: #dbfce7;
+}
+.hero .badge2 {
+  color: #1447e6;
+  background-color: #d2e0f3;
+}
+
+.nav-pills {
+    border-radius: 0;
+  border-bottom: 1px solid #e5e7eb;
+   padding: 0 0 16px;
+  margin-bottom: 24px;
+}
+
+.nav-pills .nav-link {
+  color: #6a7282;
+  background-color: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  padding: 8px 19px 10px;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.nav-pills .nav-link:hover {
+  color: #364153;
+}
+
+.nav-pills .nav-link.active {
+  color: #ed4700;
+background-color: transparent;
+  border-bottom-color: #ed4700;
+}
+.tab-content{
+    padding-bottom: 20px;
+}
+.tab-content .order {
+  width: 25px;
+  height: 25px;
+  background-color: #ed4700;
+}
+
+.tab-content .ingredients {
+  background-color: #fff8ec;
+}
+.tab-content .order2 {
+  width: 40px;
+  height: 40px;
+  background-color: #ed4700;
+  border-radius: 15px;
+}
+.tab-content .instruction {
+  height: 370px;
+  overflow-y: auto;
+  gap: 30px;
+}
+
+.nutrition-icon {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+}
+.nutrition-item {
+  background-color: #f9fafb;
+}
+.nutrition-icon1 {
+  background-color: #ffedd4;
+}
+.nutrition-icon1 .svg-inline--fa {
+  color: #f54900;
+}
+.nutrition-icon2 {
+  background-color: #dbeafe;
+}
+.nutrition-icon2 .svg-inline--fa {
+  color: #155dfc;
+}
+.nutrition-icon3 {
+  background-color: #fef9c2;
+}
+.nutrition-icon3 .svg-inline--fa {
+  color: #d08700;
+}
+.nutrition-icon4 {
+  background-color: #ffe2e2;
+}
+.nutrition-icon4 .svg-inline--fa {
+  color: #e7000b;
+}
+.nutrition-icon5 {
+  background-color: #dbfce7;
+}
+.nutrition-icon5 .svg-inline--fa {
+  color: #00a63e;
+}
+.nutrition-icon6 {
+  background-color: #fce7f3;
+}
+.nutrition-icon6 .svg-inline--fa {
+  color: #e60076;
+}
+
+.tip-item {
+  background-color: #fffbeb;
+  border-left: 4px solid #ffb000;
+}
+
+.tip-icon {
+  color: #ed7000;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+
+.btn-recipe {
+  
+  margin-top: 30px;
+  padding: 14px 24px;
+  border-radius: 16px;
+  background: linear-gradient(90deg, #ff6900 0%, #fb2c36 100%);
+  box-shadow: 0 10px 15px -3px rgba(255, 105, 0, 0.25),
+    0 4px 6px -4px rgba(255, 105, 0, 0.25);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.btn-recipe:hover {
+  transform: scale(1.06);
+  background: linear-gradient(#ED2400 100%);
+}
+
+.hero-right {
+  position: relative;
+}
+.hero-scroll {
+  position: absolute;
+  inset: 0;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #fdd3c4 transparent;
+}
+.hero-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.hero-scroll::-webkit-scrollbar-thumb {
+  background: #fdd3c4;
+  border-radius: 999px;
+}
+
+.hero-left img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  height: auto;
+  object-fit: cover;
+}
+
+.long-time-alert {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin: 10px; 
+  padding: 16px 20px;
+  border-left: 4px solid #fb2c36;
+  border-radius: 14px;
+  background-color: #fef2f2;
+  color: #c10007;
+}
+.long-time-alert i {
+  margin-top: 4px;
+  font-size: 18px;
+  color: #e7000b;
+}
+.long-time-alert h6 {
+  color: #82181a;
+}
+.long-time-alert p {
+  font-size: 14px;
+}
+
+
